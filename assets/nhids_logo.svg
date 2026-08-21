@@ -1,0 +1,16 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="512" height="512" rx="96" fill="#020817"/>
+<circle cx="256" cy="256" r="210" fill="url(#glow)" opacity="0.65"/>
+<path d="M256 54L402 115V231C402 329 342 419 256 458C170 419 110 329 110 231V115L256 54Z" fill="#071629" stroke="url(#stroke)" stroke-width="16"/>
+<path d="M160 178H352" stroke="#00D4FF" stroke-width="18" stroke-linecap="round"/>
+<path d="M160 256H352" stroke="#7C3AED" stroke-width="18" stroke-linecap="round"/>
+<path d="M160 334H352" stroke="#00D4FF" stroke-width="18" stroke-linecap="round"/>
+<circle cx="160" cy="178" r="23" fill="#020817" stroke="#00D4FF" stroke-width="10"/>
+<circle cx="352" cy="178" r="23" fill="#020817" stroke="#00D4FF" stroke-width="10"/>
+<circle cx="160" cy="256" r="23" fill="#020817" stroke="#7C3AED" stroke-width="10"/>
+<circle cx="352" cy="256" r="23" fill="#020817" stroke="#7C3AED" stroke-width="10"/>
+<circle cx="160" cy="334" r="23" fill="#020817" stroke="#00D4FF" stroke-width="10"/>
+<circle cx="352" cy="334" r="23" fill="#020817" stroke="#00D4FF" stroke-width="10"/>
+<text x="256" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="104" font-weight="900" fill="#E0F2FE">N</text>
+<defs><radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(210)"><stop stop-color="#00D4FF" stop-opacity="0.55"/><stop offset="0.55" stop-color="#7C3AED" stop-opacity="0.24"/><stop offset="1" stop-color="#020817" stop-opacity="0"/></radialGradient><linearGradient id="stroke" x1="110" y1="54" x2="402" y2="458"><stop stop-color="#00D4FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+</svg>
